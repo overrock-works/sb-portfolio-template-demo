@@ -972,12 +972,14 @@ h3,
   font-size: var(--text-xl);
   font-weight: 500;
   letter-spacing: 0.06em;
+  line-height: 1.2;
 }
 
 .about-reading {
   color: var(--color-ink-muted);
   font-size: var(--text-sm);
   letter-spacing: 0.08em;
+  line-height: 1.2;
 }
 
 .about-copy {
@@ -990,9 +992,10 @@ h3,
   margin-top: 0;
 }
 
-/* 名前との間隔だけ、グリッド gap（--space-md）の半分にする */
+/* 名前との間隔を詰め、下の文章との間隔は元のままにする */
 .about-copy .about-reading {
-  margin-top: calc(var(--space-md) / -2);
+  margin-top: -0.2rem;
+  margin-bottom: 0.285rem; /* line-height を詰めた分（1.85→1.2）を下で補う */
 }
 
 @media (min-width: 768px) {
