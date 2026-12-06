@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500">
+  <title>窓、円、色面を組み合わせた抽象グラフィック</title>
+  <rect width="1200" height="1500" fill="#efe4d6"/>
+  <circle cx="860" cy="520" r="390" fill="#f7f3ee"/>
+  <circle cx="860" cy="520" r="250" fill="none" stroke="#b33a22" stroke-width="16"/>
+  <circle cx="860" cy="520" r="72" fill="#b33a22"/>
+  <rect x="130" y="150" width="210" height="860" rx="105" fill="#1c1916"/>
+  <circle cx="235" cy="330" r="42" fill="#f6f3ee"/>
+  <rect x="130" y="1120" width="430" height="230" fill="#b33a22"/>
+  <rect x="580" y="1120" width="490" height="230" fill="#3d6b58"/>
+  <circle cx="825" cy="1235" r="62" fill="#f6f3ee"/>
+  <rect x="150" y="1400" width="150" height="10" fill="#1c1916"/>
+  <rect x="150" y="1424" width="96" height="6" fill="#8d7d6e"/>
+</svg>

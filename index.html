@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>山田 リン｜Webデザイン・イラスト・映像編集</title>
+  <meta name="description" content="山田リンのポートフォリオ。Webデザイン、イラスト、映像編集の実績とサービス、料金の目安をまとめています。ご相談はメールでどうぞ。">
+  <meta name="theme-color" content="#f6f3ee">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="author" content="山田 リン">
+
+  <!-- 公開してSNSでシェアするときは、example.com を自分のサイトの絶対URLに変えてください -->
+  <meta property="og:site_name" content="山田 リン">
+  <meta property="og:title" content="山田 リン｜Webデザイン・イラスト・映像編集">
+  <meta property="og:description" content="Webデザイン、イラスト、映像編集のポートフォリオ。実績、サービス、料金の目安。ご相談はメールで。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="images/ogp.svg">
+  <meta property="og:image:alt" content="円と色面で構成した、山田リンのポートフォリオのイメージ">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="山田 リン｜Webデザイン・イラスト・映像編集">
+  <meta name="twitter:description" content="Webデザイン、イラスト、映像編集のポートフォリオ。ご相談はメールで。">
+  <meta name="twitter:image" content="images/ogp.svg">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">山田 リン</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">メニュー</span>
+        <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="主要">
+        <a href="#works">実績</a>
+        <a href="#services">サービス</a>
+        <a href="#pricing">料金</a>
+        <a href="#about">プロフィール</a>
+        <a class="button button-small" href="#contact">相談する</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!-- 肩書きと名前。公開前に書き換えてください -->
+          <p class="eyebrow">Webデザイン / イラスト / 映像編集</p>
+          <h1 id="hero-title">山田 リン</h1>
+          <div class="hero-intro">
+            <p class="catch">余白で温度を伝え、色で記憶に残す。</p>
+            <p class="lede">店舗、出版社、小さなブランドのWeb・イラスト・映像をつくっています。<br>はじめての依頼でも、目的の整理から一緒に進めます。</p>
+          </div>
+          <div class="hero-actions">
+            <a class="button" href="#works">実績を見る</a>
+            <a class="button button-ghost" href="#contact">相談する</a>
+          </div>
+        </div>
+        <figure class="frame hero-figure">
+          <img src="images/hero.svg" width="1200" height="1500" alt="窓、円、色面を組み合わせた抽象的な縦長のグラフィック。" fetchpriority="high">
+          <figcaption>
+            <span lang="en">Selected</span>
+            <span>2024 — 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="hero-strip">
+        <ul>
+          <li><span>拠点</span>東京・オンライン</li>
+          <li><span>開始</span>2020年</li>
+          <li><span>領域</span>Web・イラスト・映像</li>
+          <li><span>返信</span>2営業日以内の目安</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="works" aria-labelledby="works-heading">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" lang="en"><span>01</span>Works</p>
+          <div>
+            <h2 id="works-heading">実績</h2>
+            <p>ブランドサイト、装画、紹介映像から、近しいものをご覧ください。</p>
+          </div>
+        </div>
+
+        <!-- data-filter と、各実績の data-category を同じ単語にすると絞り込めます -->
+        <div class="filter-bar">
+          <div class="filters" role="group" aria-label="実績の絞り込み">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">すべて</button>
+            <button class="filter" type="button" data-filter="web" aria-pressed="false">Webデザイン</button>
+            <button class="filter" type="button" data-filter="illust" aria-pressed="false">イラスト</button>
+            <button class="filter" type="button" data-filter="movie" aria-pressed="false">映像</button>
+          </div>
+          <p class="filter-count" id="filter-count">6件</p>
+        </div>
+        <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
+        <noscript>
+          <p class="noscript-note">カテゴリでの絞り込みと画像の拡大は、JavaScriptをオンにすると使えます。実績はすべて下に表示しています。</p>
+        </noscript>
+
+        <ul class="gallery">
+          <!-- 実績を増やすときは、この li をコピーして中身を書き換えます -->
+          <li class="gallery-item" data-category="web">
+            <a class="gallery-card" href="images/work-01.svg">
+              <span class="gallery-media">
+                <img src="images/work-01.svg" width="1600" height="1200" alt="丸い太陽と窓枠を組み合わせた、暖色の抽象グラフィック。" loading="lazy" decoding="async">
+              </span>
+              <span class="gallery-category">Webデザイン</span>
+              <h3 class="gallery-title">北窓カフェ ブランドサイト</h3>
+              <p class="gallery-detail">架空の喫茶店のメニューと店の空気が、最初の画面で伝わるように構成したサイトです。</p>
+            </a>
+          </li>
+          <li class="gallery-item" data-category="illust">
+            <a class="gallery-card" href="images/work-02.svg">
+              <span class="gallery-media">
+                <img src="images/work-02.svg" width="1600" height="1200" alt="黒地に大きな白い円と赤い四角が重なる、表紙のような抽象グラフィック。" loading="lazy" decoding="async">
+              </span>
+              <span class="gallery-category">イラスト</span>
+              <h3 class="gallery-title">月刊「紙音」表紙</h3>
+              <p class="gallery-detail">架空の文芸誌の表紙です。円と四角の重なりで、特集号の静けさを表しました。</p>
+            </a>
+          </li>
+          <li class="gallery-item" data-category="movie">
+            <a class="gallery-card" href="images/work-03.svg">
+              <span class="gallery-media">
+                <img src="images/work-03.svg" width="1600" height="1200" alt="青灰色の背景に斜めの雨線と、琥珀色の光の帯がある抽象グラフィック。" loading="lazy" decoding="async">
+              </span>
+              <span class="gallery-category">映像</span>
+              <h3 class="gallery-title">短編「夕立のあと」タイトル映像</h3>
+              <p class="gallery-detail">架空の短編のタイトル演出です。雨の線と一条の光で、場面の切り替わりを見せています。</p>
+            </a>
+          </li>
+          <li class="gallery-item" data-category="web">
+            <a class="gallery-card" href="images/work-04.svg">
+              <span class="gallery-media">
+                <img src="images/work-04.svg" width="1600" height="1200" alt="四つの枠に、器や布を思わせる形を置いた生成りの抽象グラフィック。" loading="lazy" decoding="async">
+              </span>
+              <span class="gallery-category">Webデザイン</span>
+              <h3 class="gallery-title">工芸店「栞」オンラインショップ</h3>
+              <p class="gallery-detail">架空の工芸店の商品一覧です。器や布を、少ない形に置き換えて並べています。</p>
+            </a>
+          </li>
+          <li class="gallery-item" data-category="illust">
+            <a class="gallery-card" href="images/work-05.svg">
+              <span class="gallery-media">
+                <img src="images/work-05.svg" width="1600" height="1200" alt="円と三角で小鳥と葉っぱを表した、絵本のような抽象グラフィック。" loading="lazy" decoding="async">
+              </span>
+              <span class="gallery-category">イラスト</span>
+              <h3 class="gallery-title">絵本『こまどりの郵便』挿絵</h3>
+              <p class="gallery-detail">架空の絵本の一場面です。小鳥と葉を、少ない形だけで描いています。</p>
+            </a>
+          </li>
+          <li class="gallery-item" data-category="movie">
+            <a class="gallery-card" href="images/work-06.svg">
+              <span class="gallery-media">
+                <img src="images/work-06.svg" width="1600" height="1200" alt="暗い背景に、上から広がる光の円錐とランプの形がある抽象グラフィック。" loading="lazy" decoding="async">
+              </span>
+              <span class="gallery-category">映像</span>
+              <h3 class="gallery-title">製品紹介「HIKARI LAMP」</h3>
+              <p class="gallery-detail">架空の照明器具の紹介映像です。暗い画面に、光の円錐が広がるカットを置いています。</p>
+            </a>
+          </li>
+        </ul>
+        <p class="gallery-empty" id="gallery-empty" hidden>このカテゴリの実績はまだありません。</p>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" lang="en"><span>02</span>Services</p>
+          <div>
+            <h2 id="services-heading">サービス内容</h2>
+            <p>内容は組み合わせられます。近いものから、メールで相談してください。</p>
+          </div>
+        </div>
+        <div class="card-grid">
+          <article class="service-card">
+            <p class="service-index">01</p>
+            <h3>Webデザイン</h3>
+            <p>サイトの骨格、見た目、スマホでの読みやすさまで設計します。店舗や個人の小さなサイトが中心です。</p>
+            <ul class="check-list">
+              <li>構成と画面のデザイン</li>
+              <li>スマホ幅の調整</li>
+              <li>公開用データの整理</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <p class="service-index">02</p>
+            <h3>イラスト</h3>
+            <p>表紙、挿絵、告知用の絵。一枚から、トーンを揃えたシリーズまで受けています。</p>
+            <ul class="check-list">
+              <li>ラフと清書</li>
+              <li>シリーズのトーン設計</li>
+              <li>印刷やSNS向けの書き出し</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <p class="service-index">03</p>
+            <h3>映像編集</h3>
+            <p>カット、テロップ、色、音。紹介映像やタイトル映像のテンポを整えます。</p>
+            <ul class="check-list">
+              <li>カット編集</li>
+              <li>テロップと色の調整</li>
+              <li>書き出し（想定は mp4）</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" lang="en"><span>03</span>Pricing</p>
+          <div>
+            <h2 id="pricing-heading">料金の目安</h2>
+            <p>金額は税別の目安です。ページ数、尺、素材の有無で変わります。</p>
+          </div>
+        </div>
+        <!-- 金額と「円〜」はサンプルです。公開前に自分の料金へ変えてください -->
+        <div class="card-grid price-grid">
+          <article class="price-card">
+            <p class="plan-kicker">単発の制作</p>
+            <h3>ライト</h3>
+            <p class="price">50,000<span class="price-unit">円〜</span></p>
+            <p class="price-note">税別・目安</p>
+            <p class="plan-for">まずは一点だけ頼みたいとき</p>
+            <ul class="check-list">
+              <li>Webなら1ページまで</li>
+              <li>イラストなら1点まで</li>
+              <li>映像なら60秒以内</li>
+              <li>修正は2回まで</li>
+              <li>納期の目安は2週間</li>
+            </ul>
+            <a class="button button-ghost" href="#contact">この内容で相談する</a>
+          </article>
+          <article class="price-card is-featured">
+            <p class="plan-kicker"><span class="badge">よく選ばれています</span></p>
+            <h3>スタンダード</h3>
+            <p class="price">180,000<span class="price-unit">円〜</span></p>
+            <p class="price-note">税別・目安</p>
+            <p class="plan-for">小さなブランドの顔をつくるとき</p>
+            <ul class="check-list">
+              <li>サイトなら5ページ前後</li>
+              <li>または絵の一式</li>
+              <li>または2〜3分の映像</li>
+              <li>修正は3回まで</li>
+              <li>納期の目安は1〜1.5か月</li>
+            </ul>
+            <a class="button" href="#contact">この内容で相談する</a>
+          </article>
+          <article class="price-card">
+            <p class="plan-kicker">まとめて依頼</p>
+            <h3>プレミアム</h3>
+            <p class="price">400,000<span class="price-unit">円〜</span></p>
+            <p class="price-note">税別・目安</p>
+            <p class="plan-for">世界観から公開まで任せたいとき</p>
+            <ul class="check-list">
+              <li>方向性の設計から参加</li>
+              <li>デザインと実装、または編集</li>
+              <li>打ち合わせは複数回</li>
+              <li>修正は工程ごとに相談</li>
+              <li>納期の目安は2〜3か月</li>
+            </ul>
+            <a class="button button-ghost" href="#contact">この内容で相談する</a>
+          </article>
+        </div>
+        <ul class="pricing-notes">
+          <li>撮影、素材の購入、有料フォントの代金は含みません。</li>
+          <li>急ぎのスケジュールは、別途相談になります。</li>
+          <li>正式なお見積もりは、内容を伺ってからお出しします。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" lang="en"><span>04</span>About</p>
+          <div>
+            <h2 id="about-heading">プロフィール</h2>
+            <p>言葉になる前の印象を、形にする仕事をしています。</p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <figure class="frame about-figure">
+            <img src="images/profile.svg" width="1200" height="1500" alt="山田リンのポートレート。円と単純な形で描いた、絵本のようなイラスト。" loading="lazy" decoding="async">
+            <figcaption>
+              <span lang="en">Tokyo</span>
+              <span>2026</span>
+            </figcaption>
+          </figure>
+          <div class="about-copy">
+            <p class="about-name">山田 リン</p>
+            <p class="about-reading">やまだ りん</p>
+            <p>東京を拠点に、2020年からフリーランスとして活動しています。Web、イラスト、映像を行き来しながら、店や本や道具の「なんとなく好き」を、見える形にしています。</p>
+            <p>写真が少ない案件でも、色と形で世界観を組み立てるのが得意です。やりとりはオンラインが中心で、全国から依頼を受けています。</p>
+            <ul class="check-list">
+              <li>トーンの設計と、小さなサイト</li>
+              <li>装画、挿絵、告知用の絵</li>
+              <li>紹介映像とタイトル映像</li>
+              <li>主なツールは Figma、Photoshop、Illustrator、Premiere Pro</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" lang="en"><span>05</span>Contact</p>
+          <div>
+            <h2 id="contact-heading">連絡先</h2>
+            <p>新規の依頼、お見積もり、進行中の質問はメールで受け付けています。</p>
+          </div>
+        </div>
+        <div class="contact-panel">
+          <div>
+            <h3>送るときに書いてほしいこと</h3>
+            <ul class="check-list">
+              <li>ご用件（Web / イラスト / 映像）</li>
+              <li>希望の時期と、予算の目安</li>
+              <li>参考にしているサイトや画像のURL</li>
+            </ul>
+            <p class="contact-hours">通常、2営業日以内を目安にご返信します。平日 10:00–18:00 に確認しています。</p>
+          </div>
+          <div class="contact-aside">
+            <!-- メールアドレスはここだけです。hello@example.com を書き換えてください -->
+            <a class="button contact-mail" href="mailto:hello@example.com?subject=%E3%80%90%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E3%80%91%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">hello@example.com</a>
+            <p class="contact-hours">メールアプリが開きます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="footer-brand" href="#top">山田 リン</a>
+        <p class="footer-role">Webデザイン / イラスト / 映像編集</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッター">
+        <a href="#works">実績</a>
+        <a href="#services">サービス</a>
+        <a href="#pricing">料金</a>
+        <a href="#about">プロフィール</a>
+        <a href="#contact">連絡先</a>
+      </nav>
+      <p class="copyright">© 2026 山田 リン</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-panel">
+      <div class="lightbox-toolbar">
+        <button class="lightbox-close" id="lightbox-close" type="button">閉じる</button>
+      </div>
+      <img class="lightbox-image" id="lightbox-image" src="images/work-01.svg" alt="" width="1600" height="1200">
+      <div class="lightbox-caption">
+        <div id="lightbox-live" aria-live="polite" aria-atomic="true">
+          <p class="gallery-category" id="lightbox-category">Webデザイン</p>
+          <h2 class="gallery-title" id="lightbox-title">実績</h2>
+          <p id="lightbox-detail"></p>
+          <p class="lightbox-count" id="lightbox-count"></p>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" id="lightbox-prev">前の実績</button>
+          <button type="button" id="lightbox-next">次の実績</button>
+        </div>
+        <p class="lightbox-hint">左右の矢印キーでも移動できます。</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
