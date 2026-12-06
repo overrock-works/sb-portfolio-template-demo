@@ -990,6 +990,11 @@ h3,
   margin-top: 0;
 }
 
+/* 名前との間隔だけ、グリッド gap（--space-md）の半分にする */
+.about-copy .about-reading {
+  margin-top: calc(var(--space-md) / -2);
+}
+
 @media (min-width: 768px) {
   .about-grid {
     grid-template-columns: minmax(14rem, 0.8fr) minmax(0, 1.2fr);
