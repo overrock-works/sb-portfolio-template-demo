@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <title>円と四角が重なる表紙のような抽象グラフィック</title>
+  <rect width="1600" height="1200" fill="#1c1916"/>
+  <circle cx="1040" cy="430" r="430" fill="#f6f3ee"/>
+  <rect x="160" y="250" width="560" height="720" fill="#b33a22"/>
+  <circle cx="440" cy="610" r="160" fill="none" stroke="#f6f3ee" stroke-width="18"/>
+  <circle cx="1280" cy="920" r="110" fill="#3d6b58"/>
+  <rect x="180" y="1040" width="180" height="12" fill="#f6f3ee"/>
+  <rect x="180" y="1070" width="110" height="8" fill="#e7b59a"/>
+</svg>

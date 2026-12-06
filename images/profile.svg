@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500">
+  <title>円と単純な形で描いた人物のイラスト</title>
+  <rect width="1200" height="1500" fill="#e7d5c6"/>
+  <circle cx="860" cy="360" r="210" fill="#f7f3ee"/>
+  <path d="M150 1500h900V1080c0-210-180-340-450-340S150 870 150 1080Z" fill="#1c1916"/>
+  <circle cx="338" cy="760" r="46" fill="#f0cbb8"/>
+  <circle cx="862" cy="760" r="46" fill="#f0cbb8"/>
+  <rect x="545" y="900" width="110" height="210" rx="40" fill="#f0cbb8"/>
+  <circle cx="600" cy="640" r="270" fill="#1c1916"/>
+  <circle cx="600" cy="730" r="232" fill="#f3d4c3"/>
+  <circle cx="518" cy="760" r="12" fill="#1c1916"/>
+  <circle cx="682" cy="760" r="12" fill="#1c1916"/>
+  <path d="M548 860c28 34 86 34 116 0" fill="none" stroke="#b33a22" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="456" cy="830" rx="34" ry="18" fill="#e7b0a2" opacity="0.9"/>
+  <ellipse cx="744" cy="830" rx="34" ry="18" fill="#e7b0a2" opacity="0.9"/>
+  <path d="M455 980h290l-36 78c-28-46-62-36-92 8-24-48-62-36-162-86z" fill="#b33a22"/>
+</svg>

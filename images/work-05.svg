@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <title>小鳥と葉の抽象グラフィック</title>
+  <rect width="1600" height="1200" fill="#f8efe6"/>
+  <circle cx="430" cy="620" r="340" fill="#f0d5c0"/>
+  <ellipse cx="360" cy="430" rx="70" ry="150" transform="rotate(-28 360 430)" fill="#3d6b58"/>
+  <ellipse cx="300" cy="560" rx="46" ry="110" transform="rotate(20 300 560)" fill="#2f5a49"/>
+  <circle cx="1180" cy="250" r="70" fill="#e7b59a"/>
+  <ellipse cx="980" cy="700" rx="190" ry="130" fill="#1c1916"/>
+  <circle cx="1185" cy="590" r="92" fill="#1c1916"/>
+  <path d="M1268 590l90 22-90 28z" fill="#b33a22"/>
+  <circle cx="1216" cy="568" r="8" fill="#f6f3ee"/>
+  <path d="M900 800c40 70 120 90 120 90" fill="none" stroke="#1c1916" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1040 810c20 70 40 90 40 90" fill="none" stroke="#1c1916" stroke-width="8" stroke-linecap="round"/>
+</svg>

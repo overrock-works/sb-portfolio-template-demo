@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <title>光の円錐とランプの抽象グラフィック</title>
+  <defs>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3ddb8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#f3ddb8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="#1a1714"/>
+  <path d="M800 210 L1180 980 L420 980 Z" fill="url(#cone)"/>
+  <rect x="792" y="210" width="16" height="150" fill="#f6f3ee"/>
+  <circle cx="800" cy="190" r="74" fill="#f6f3ee"/>
+  <circle cx="800" cy="190" r="28" fill="#e2b07a"/>
+  <ellipse cx="800" cy="990" rx="360" ry="28" fill="#3a3128"/>
+  <rect x="150" y="1040" width="160" height="8" fill="#f6f3ee" opacity="0.75"/>
+  <rect x="150" y="1062" width="90" height="6" fill="#e2b07a"/>
+</svg>
